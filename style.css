@@ -125,7 +125,7 @@ h3 { font-weight:700; }
 /* Chiffres clés : rubriques centrées, bordure jaune */
 .kpis { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .kpis.light { grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); }
-.kpi { background:var(--navy); color:#fff; border:2px solid var(--yellow); border-radius:16px; padding:24px 18px;
+.kpi { background:var(--navy); color:#fff; border:2px solid var(--navy); border-radius:16px; padding:24px 18px;
   display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
 .kpi strong { display:block; font-size:1.9rem; font-weight:800; line-height:1.2; }
 .kpi span { font-size:.9rem; opacity:.9; margin-top:4px; }
