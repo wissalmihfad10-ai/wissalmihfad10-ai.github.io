@@ -155,3 +155,37 @@ blockquote { border-left:4px solid var(--navy); background:var(--light); padding
   h2 { font-size:1.8rem; }
   section:not(.hero):not(.p-sec) { padding:56px 24px; }
 }
+/* ================= AJUSTEMENTS ================= */
+
+/* --- Hero : nom et titre sur une seule ligne --- */
+.hero { grid-template-columns:1.5fr 1fr; }
+.hero-text { min-width:0; }
+.hero h1 { font-size:clamp(2.6rem,5.2vw,4.4rem); white-space:nowrap; }
+.role { font-size:clamp(1rem,1.5vw,1.2rem); white-space:nowrap; }
+
+/* --- Section Projets : phrase sur une seule ligne --- */
+#projects .section-sub { max-width:none; font-size:1rem; }
+
+/* --- Certification : rubrique compacte, même style --- */
+#certifications { padding-top:50px; padding-bottom:50px; }
+#certifications h2 { font-size:1.8rem; margin-bottom:22px; }
+.certs { display:block; max-width:760px; }
+.cert { flex-direction:row; align-items:stretch; }
+.cert-img { flex:0 0 300px; display:flex; align-items:center; border-bottom:0; border-right:1px solid var(--line); }
+.cert-img img { aspect-ratio:auto; padding:12px; object-fit:contain; }
+.cert-body { justify-content:center; padding:20px 26px; }
+.cert:hover .cert-img { border-right-color:rgba(255,255,255,.25); }
+
+/* --- Pages projet : texte aligné sur toute la largeur --- */
+.p-sec p, .note, blockquote, .objectives, .reco, .lead { max-width:none; }
+.p-sec p, .note, blockquote, .objectives li, .reco li, .findings span, .done-card p, .lead {
+  text-align:justify; hyphens:auto; -webkit-hyphens:auto;
+}
+.p-head, .p-sec { text-align:left; }
+
+/* --- Mobile --- */
+@media (max-width:820px) {
+  .hero h1, .role { white-space:normal; }
+  .cert { flex-direction:column; }
+  .cert-img { flex:none; border-right:0; border-bottom:1px solid var(--line); }
+}
