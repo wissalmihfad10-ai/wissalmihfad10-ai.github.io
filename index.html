@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ton Nom | Data Analyst</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Figtree:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#">Ton Nom</a>
+  <nav>
+    <a href="#about" data-i18n="nav_about">À propos</a>
+    <a href="#experience" data-i18n="nav_exp">Expérience</a>
+    <a href="#projects" data-i18n="nav_proj">Projets</a>
+    <a href="#education" data-i18n="nav_edu">Formation</a>
+    <a href="#skills" data-i18n="nav_skills">Compétences</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <button id="lang">EN</button>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Ton<br>Nom</h1>
+    <p class="role" data-i18n="role">Data Analyst</p>
+    <p class="tagline" data-i18n="tagline">Je transforme des données brutes en tableaux de bord clairs pour aider à décider.</p>
+    <div class="buttons">
+      <a class="btn dark" href="#contact" data-i18n="btn_contact">Me contacter</a>
+      <a class="btn outline" href="#projects" data-i18n="btn_proj">Voir mes projets</a>
+    </div>
+    <div class="meta">
+      <span>Paris, France</span>
+      <span class="badge" data-i18n="badge">Ouvert aux opportunités en CDI</span>
+    </div>
+  </div>
+  <div class="photo"><img src="photo.jpg" alt="Photo de profil"></div>
+</section>
+
+<section id="about"><h2 data-i18n="nav_about">À propos</h2><p data-i18n="about_text">Ton texte de présentation.</p></section>
+<section id="experience"><h2 data-i18n="nav_exp">Expérience</h2><p>Tes expériences.</p></section>
+
+<section id="projects">
+  <h2 data-i18n="nav_proj">Projets</h2>
+  <div class="cards">
+    <a class="card" href="https://github.com/wissalmihfad10-ai/Portfolio-PowerBI/tree/main/Projet-1-B-Finances" target="_blank">
+      <h3>B-Finances</h3>
+      <p data-i18n="p1">Dashboard Power BI sur le crédit immobilier.</p>
+    </a>
+    <a class="card" href="https://github.com/wissalmihfad10-ai/Portfolio-PowerBI/tree/main/Projet-2-GlobalTech" target="_blank">
+      <h3>GlobalTech</h3>
+      <p data-i18n="p2">Description du projet 2.</p>
+    </a>
+    <a class="card" href="https://github.com/wissalmihfad10-ai/Portfolio-PowerBI/tree/main/Projet-3-BioSphere" target="_blank">
+      <h3>BioSphere</h3>
+      <p data-i18n="p3">Description du projet 3.</p>
+    </a>
+  </div>
+</section>
+
+<section id="education"><h2 data-i18n="nav_edu">Formation</h2><p>Tes diplômes et certifications (ex. PL-300).</p></section>
+<section id="skills"><h2 data-i18n="nav_skills">Compétences</h2><p>Power BI, DAX, Power Query, SQL, Excel…</p></section>
+<section id="contact"><h2 data-i18n="nav_contact">Contact</h2><p>email@exemple.com · <a href="https://linkedin.com/in/ton-profil">LinkedIn</a></p></section>
+
+<script src="script.js"></script>
+</body>
+</html>
