@@ -226,7 +226,6 @@ function renderProject() {
 
     <section class="p-sec">
       <h2>Aperçu du dashboard</h2>
-      <p class="section-sub">Clique sur une capture pour l'ouvrir en grand.</p>
       <div class="gallery">
         ${p.pages.map(pg => `
           <figure>
