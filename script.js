@@ -10,6 +10,10 @@ const PROJECTS = {
     subtitle: "Dashboard d'analyse de crédits immobiliers",
     intro: "Dashboard Power BI de pilotage de l'activité de prêts immobiliers d'une banque régionale bretonne : suivi des demandes, performance des agences et analyse des risques.",
     note: `Projet d'apprentissage basé sur le cas d'étude « Crédit Breton » du cours OpenClassrooms <a href="https://openclassrooms.com/fr/courses/7110891-realisez-des-dashboards-avec-power-bi" target="_blank" rel="noopener">« Réalisez des dashboards avec Power BI »</a>. Le jeu de données et le cas d'usage proviennent de ce cours.`,
+    techKpis: [
+      ["5", "feuilles Excel sources"], ["200", "demandes de prêt (table de faits)"], ["8", "colonnes dans la table de faits"],
+      ["5", "pages de rapport (dont 2 de drill-through)"], ["7", "mesures DAX"], ["6", "agences comparées"]
+    ],
     context: "La direction disposait de rapports macroéconomiques figés d'un côté et de registres de dossiers de l'autre, sans lien entre les deux. Le dashboard répond à trois objectifs :",
     objectives: [
       ["Transparence", "visualiser les volumes et descendre jusqu'au profil de chaque emprunteur (drill-through)."],
@@ -17,9 +21,9 @@ const PROJECTS = {
       ["Maîtrise des risques", "surveiller la politique d'octroi par âge, profession et situation familiale."]
     ],
     problem: "Comment centraliser, auditer et piloter dynamiquement l'activité de prêts immobiliers sur l'ensemble du réseau régional pour concilier croissance commerciale, transparence opérationnelle et maîtrise rigoureuse des risques de crédit ?",
-    kpis: [
-      ["92", "clients"], ["200", "demandes de prêt"], ["17 M€", "prêtés (2018 à 2021)"],
-      ["77 %", "taux d'acceptation"], ["14 %", "taux de vigilance"], ["3 M€", "montant en risque"]
+    results: [
+      ["92", "clients"], ["17 M€", "prêtés (2018 à 2021)"], ["77 %", "taux d'acceptation"],
+      ["14 %", "taux de vigilance"], ["3 M€", "montant en risque"]
     ],
     done: [
       ["Power Query", "Nettoyage des données, fusion de la table Apport dans la table de faits (jointure externe gauche)."],
@@ -63,6 +67,10 @@ const PROJECTS = {
     subtitle: "Dashboard de performance du support client",
     intro: "Dashboard Power BI de pilotage du service support : volume et priorité des tickets, performance des équipes et analyse du comportement des clients (2020 à 2021).",
     note: `Projet d'apprentissage réalisé pour consolider mes compétences Power BI. Les données proviennent du jeu de données public <a href="https://kaggle.com/datasets/suraj520/customer-support-ticket-dataset" target="_blank" rel="noopener">Customer Support Ticket Dataset</a> (Kaggle). Le cas d'usage GlobalTech, le modèle de données, les mesures DAX, les pages du rapport et l'analyse sont mon travail.`,
+    techKpis: [
+      ["3", "fichiers CSV sources"], ["8 469", "tickets (table de faits)"], ["14", "colonnes dans la table de faits"],
+      ["3", "pages de rapport"], ["9", "mesures DAX"], ["42", "produits suivis"]
+    ],
     context: "La direction manquait de visibilité sur l'efficacité du support : les données de tickets restaient cloisonnées ou exploitées de façon statique. Le dashboard répond à trois besoins :",
     objectives: [
       ["Pilotage global", "suivre les volumes et anticiper les pics d'activité."],
@@ -70,9 +78,9 @@ const PROJECTS = {
       ["Comportement client", "analyser la satisfaction et la récurrence selon l'âge, le genre, le produit et la priorité."]
     ],
     problem: "Comment centraliser et analyser dynamiquement le cycle de vie des tickets d'assistance pour concilier optimisation de la charge opérationnelle des agents, respect des objectifs de résolution et amélioration continue de la satisfaction client ?",
-    kpis: [
-      ["8 469", "tickets"], ["7 898", "clients uniques"], ["33 %", "résolution (objectif 50 %)"],
-      ["3,0 / 5", "satisfaction moyenne"], ["12 h", "délai moyen de 1re réponse"], ["6 %", "récurrence client"]
+    results: [
+      ["7 898", "clients uniques"], ["33 %", "résolution (objectif 50 %)"], ["3,0 / 5", "satisfaction moyenne"],
+      ["12 h", "délai moyen de 1re réponse"], ["6 %", "récurrence client"]
     ],
     done: [
       ["Power Query", "Connexion et préparation des tables sources (tickets, clients, agents)."],
@@ -117,6 +125,10 @@ const PROJECTS = {
     subtitle: "Dashboard de pilotage commercial et logistique",
     intro: "Dashboard Power BI de suivi d'une activité internationale de distribution de produits botaniques (E-commerce et Retail) : performance commerciale, supply chain et portefeuille clients (2023 à 2024).",
     note: `Projet d'apprentissage réalisé pour consolider mes compétences Power BI. Le jeu de données d'entraînement provient du cours LinkedIn Learning <a href="https://www.linkedin.com/learning/l-essentiel-de-power-bi-2024" target="_blank" rel="noopener">« L'essentiel de Power BI »</a>.`,
+    techKpis: [
+      ["4", "feuilles Excel sources"], ["522", "lignes de commandes (table de faits)"], ["70", "produits dans le catalogue"],
+      ["4", "pages de rapport"], ["10", "mesures DAX"], ["2", "relations de dates (active et inactive)"]
+    ],
     context: "La direction souhaitait sortir des rapports statiques Excel pour disposer d'un pilotage centralisé et interactif. Le dashboard s'articule autour de trois piliers :",
     objectives: [
       ["Performance commerciale", "suivre le chiffre d'affaires, la saisonnalité et la contribution des familles de produits."],
@@ -124,9 +136,9 @@ const PROJECTS = {
       ["Portefeuille clients", "suivre l'activité, le panier moyen et la répartition géographique du chiffre d'affaires."]
     ],
     problem: "Comment centraliser, unifier et analyser dynamiquement l'écosystème de données pour piloter la croissance commerciale, optimiser les flux logistiques internationaux et maximiser la valeur du portefeuille clients ?",
-    kpis: [
-      ["75 095 €", "chiffre d'affaires"], ["1 536", "unités vendues"], ["522", "commandes"],
-      ["20", "fournisseurs"], ["188 / 200", "clients actifs"], ["399 €", "panier moyen par client"]
+    results: [
+      ["75 095 €", "chiffre d'affaires"], ["1 536", "unités vendues"], ["20", "fournisseurs"],
+      ["188 / 200", "clients actifs"], ["399 €", "panier moyen par client"]
     ],
     done: [
       ["Power Query", "Normalisation des types, nettoyage de la casse et des espaces, masquage des clés techniques dans la vue rapport."],
@@ -189,9 +201,9 @@ function renderProject() {
     </header>
 
     <section class="p-sec">
-      <h2>Chiffres clés</h2>
+      <h2>Chiffres clés du projet</h2>
       <div class="kpis">
-        ${p.kpis.map(k => `<div class="kpi"><strong>${k[0]}</strong><span>${k[1]}</span></div>`).join("")}
+        ${p.techKpis.map(k => `<div class="kpi"><strong>${k[0]}</strong><span>${k[1]}</span></div>`).join("")}
       </div>
     </section>
 
@@ -223,6 +235,13 @@ function renderProject() {
               <img src="${RAW}${p.folder}/Images/${pg[1]}" alt="${pg[0]}" loading="lazy">
             </a>
           </figure>`).join("")}
+      </div>
+    </section>
+
+    <section class="p-sec">
+      <h2>Résultats de l'analyse</h2>
+      <div class="kpis light">
+        ${p.results.map(k => `<div class="kpi"><strong>${k[0]}</strong><span>${k[1]}</span></div>`).join("")}
       </div>
     </section>
 
