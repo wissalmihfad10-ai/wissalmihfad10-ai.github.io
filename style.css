@@ -20,12 +20,13 @@ h1,h2,h3 { font-family:'Inter',Arial,sans-serif; letter-spacing:-.02em; }
 .nav-cta:hover { background:var(--navy); color:#fff; }
 
 /* ---------- Boutons ---------- */
-/* Tous les boutons : blancs, bleu marine au survol et au clic */
-.btn.dark, .btn.outline { background:#fff; color:var(--navy); border:1px solid var(--navy); }
+.buttons, .files { display:flex; flex-wrap:wrap; gap:14px; margin:28px 0; }
+.btn { display:inline-block; padding:14px 28px; border-radius:999px; border:1px solid var(--navy); font-weight:600; transition:.2s; background:#fff; color:var(--navy); cursor:pointer; }
+.btn.dark, .btn.outline { background:#fff; color:var(--navy); }
+.btn:hover, .btn:active, .btn:focus-visible,
 .btn.dark:hover, .btn.outline:hover,
 .btn.dark:active, .btn.outline:active,
 .btn.dark:focus-visible, .btn.outline:focus-visible { background:var(--navy); color:#fff; opacity:1; }
-
 /* ---------- Hero ---------- */
 .hero { display:grid; grid-template-columns:1.5fr 1fr; gap:50px; align-items:center;
   max-width:1200px; margin:auto; padding:70px 24px; }
