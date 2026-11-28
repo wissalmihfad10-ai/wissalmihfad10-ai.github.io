@@ -127,3 +127,4 @@ blockquote { border-left:4px solid var(--navy); background:var(--light); padding
   h2 { font-size:2rem; }
   section:not(.hero):not(.p-sec) { padding:56px 24px; }
 }
+.card img { max-width:100%; height:auto; }
