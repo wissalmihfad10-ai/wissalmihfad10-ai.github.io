@@ -254,7 +254,6 @@ function renderProject() {
       <h2>Fichiers et documentation</h2>
       <div class="files">
         ${p.files.map(f => `<a class="btn outline" href="${BLOB}${p.folder}/${f[1]}" target="_blank" rel="noopener">${f[0]}</a>`).join("")}
-        <a class="btn dark" href="${TREE}${p.folder}" target="_blank" rel="noopener">Dossier complet sur GitHub</a>
       </div>
       <p class="tools">Le fichier Power BI (.pbix) est disponible sur demande par email.</p>
       <p class="tools"><strong>Outils :</strong> ${p.tools}</p>
