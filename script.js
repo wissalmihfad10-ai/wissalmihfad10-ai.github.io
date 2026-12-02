@@ -64,7 +64,7 @@ const PROJECTS = {
     title: "GlobalTech",
     subtitle: "Dashboard de performance du support client",
     intro: "Dashboard Power BI de pilotage du service support : volume et priorité des tickets, performance des équipes et analyse du comportement des clients (2020 à 2021).",
-    note: `Projet d'apprentissage réalisé pour consolider mes compétences Power BI. Les données proviennent du jeu de données public <a href="https://kaggle.com/datasets/suraj520/customer-support-ticket-dataset" target="_blank" rel="noopener">Customer Support Ticket Dataset</a> (Kaggle). Le cas d'usage GlobalTech, le modèle de données, les mesures DAX, les pages du rapport et l'analyse sont mon travail.`,
+    note: `Projet d'apprentissage réalisé pour consolider mes compétences Power BI. Les données proviennent du jeu de données public <a href="https://kaggle.com/datasets/suraj520/customer-support-ticket-dataset" target="_blank" rel="noopener">Customer Support Ticket Dataset</a> (Kaggle).`,
     techKpis: [
       ["3", "fichiers CSV sources"], ["8 469", "tickets (table de faits)"], ["14", "colonnes dans la table de faits"],
       ["3", "pages de rapport"], ["9", "mesures DAX"], ["42", "produits suivis"]
