@@ -54,8 +54,6 @@ const PROJECTS = {
     ],
     files: [
       ["Rapport détaillé (PDF)", "BFinancesDoc.pdf"],
-      ["Rapport Power BI (.pbix)", "RapportBFinances.pbix"],
-      ["Données (Excel)", "DataCB.xlsx"]
     ],
     tools: "Power BI Desktop · DAX · Power Query · Excel"
   },
@@ -110,10 +108,6 @@ const PROJECTS = {
     ],
     files: [
       ["Rapport d'analyse (PDF)", "GlobalTechDoc.pdf"],
-      ["Rapport Power BI (.pbix)", "RapportGlobalTech.pbix"],
-      ["Tickets de support (CSV)", "customer_support_tickets.csv"],
-      ["Clients (CSV)", "DimClients.csv"],
-      ["Agents (CSV)", "DimAgents.csv"]
     ],
     tools: "Power BI Desktop · DAX · Power Query"
   },
@@ -169,8 +163,6 @@ const PROJECTS = {
     ],
     files: [
       ["Rapport de projet (PDF)", "BioSphereAnalyticsDoc.pdf"],
-      ["Rapport Power BI (.pbix)", "RapportBioSphere.pbix"],
-      ["Données de ventes (Excel)", "04_01_ventes.xlsx"]
     ],
     tools: "Power BI Desktop · DAX · Power Query · Excel"
   }
